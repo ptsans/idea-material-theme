@@ -1,0 +1,20 @@
+{
+  "name": "material-darker-compact",
+  "displayName": "Material Darker Compact",
+  "description": "Port of the customised Material Darker Compact JetBrains theme for VS Code and Cursor.",
+  "version": "0.1.5",
+  "publisher": "ptsans",
+  "license": "MIT",
+  "private": true,
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Material Darker Compact",
+        "uiTheme": "vs-dark",
+        "path": "./themes/material-darker-compact-color-theme.json"
+      }
+    ]
+  }
+}

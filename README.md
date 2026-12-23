@@ -8,3 +8,9 @@
 ## Build
 
 `jar cvf plugin.jar -C ./Custom_Material_Darker .`
+
+## Vscode
+
+`code --install-extension vscode/material-darker-compact.vsix`
+
+Пересобрать его можно через vscode/build.sh.
